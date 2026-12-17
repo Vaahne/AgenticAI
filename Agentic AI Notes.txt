@@ -1,0 +1,15 @@
+Agentic AI
+=================
+Create folder Agentic_AI
+	python --version
+	python -m venv venv (creating virtual environment)
+	source venv/Scripts/activate ( the output should be (venv) )
+	
+	python -m pip install --upgrade pip
+	pip install pandas openpyxl jupyter
+
+In windows Install ollama
+----------------------------
+ irm https://ollama.com/install.ps1 | iex
+ ollama --version
+ ollama pull qwen2.5:1.5b (download small language model)
